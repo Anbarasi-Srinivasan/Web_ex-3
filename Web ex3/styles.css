@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background-color: #e8f5e9;
+}
+
+header {
+    background-color: #7111ba;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #3fd6e0;
+    text-shadow: 2px 2px 4px #000000;
+    margin: 0;
+    font-size: 2.5em;
+}
+
+nav {
+    background-color: #d461ca;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+.character-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.character-card {
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.character-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.character-card img {
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 50%;
+    border: 5px solid #d461ca;
+    margin-bottom: 15px;
+}
+
+.character-card h2 {
+    color: #2196f3;
+    margin: 10px 0;
+}
+
+.character-card p {
+    color: #555;
+    line-height: 1.5;
+}
+
+footer {
+    background-color: #7111ba;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
